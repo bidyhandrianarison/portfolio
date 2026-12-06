@@ -23,6 +23,9 @@ export async function generateMetadata({
       : "Hybrid engineer building mobile apps, AI systems, and design systems.";
 
   return {
+    title: {
+      absolute: "Software Engineer | AI, Web & Mobile",
+    },
     description,
     alternates: pageAlternates(locale),
   };
